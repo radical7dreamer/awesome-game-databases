@@ -134,6 +134,7 @@ This is a list of video game resources: game databases, wikis, preservation proj
 - [Championspedia](https://thechampionspedia.com/) - Damage calculator and team builder for Pokémon Champions.
 - [Combopedia](https://combopedia.com/) - Movelists for fighting game characters.
 - [Craftapedia](https://craftapedia.com/) - Minecraft recipes, items, blocks and mobs.
+- [Fable Game Map](https://fablegamemap.com/) - Unofficial maps and guides for the Fable series, covering Bowerstone, Albion's regions and Fable II and Fable III collectibles.
 - [Glitch City Wiki](https://glitchcity.wiki/) - Wiki on glitches in Pokémon and other games.
 - [JRPGpedia](https://jrpgpedia.com/) - Japanese RPG database covering 4,437 games across 97 platforms and 306 series.
 - [Mario Wiki](https://www.mariowiki.com/) - Wiki covering the Mario franchise.
