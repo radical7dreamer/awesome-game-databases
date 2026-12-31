@@ -34,6 +34,7 @@ This is a list of video game resources: game databases, wikis, preservation proj
 - [Atarimania](https://www.atarimania.com/) - Catalog of Atari games, hardware and manuals.
 - [World of Spectrum](https://worldofspectrum.org/) - Archive and database for the Sinclair ZX Spectrum.
 - [Games Database](https://www.gamesdatabase.org/) - Browsable catalog of games by platform.
+- [PixelPulse News N64 Release List](https://pixelpulsenews.42web.io/n64-games-list/) - Catalog of all 286 North American Nintendo 64 releases, rebuilt from Nintendo of America's archived release data, with a source and check date on every row.
 
 ### Preservation and Archives
 
